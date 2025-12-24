@@ -1,0 +1,32 @@
+{
+  "uuids": {
+    "phone_id": "REPLACE_WITH_REAL_VALUE",
+    "uuid": "REPLACE_WITH_REAL_VALUE",
+    "client_session_id": "REPLACE_WITH_REAL_VALUE",
+    "advertising_id": "REPLACE_WITH_REAL_VALUE",
+    "android_device_id": "REPLACE_WITH_REAL_VALUE",
+    "request_id": "REPLACE_WITH_REAL_VALUE",
+    "tray_session_id": "REPLACE_WITH_REAL_VALUE"
+  },
+  "mid": "REPLACE_WITH_REAL_VALUE",
+  "ig_u_rur": null,
+  "ig_www_claim": null,
+  "authorization_data": {
+    "ds_user_id": "YOUR_USER_ID",
+    "sessionid": "YOUR_SESSION_ID"
+  },
+  "cookies": {},
+  "last_login": 0,
+  "device_settings": {
+    "app_version": "269.0.0.18.75",
+    "android_version": 26,
+    "android_release": "8.0.0",
+    "dpi": "480dpi",
+    "resolution": "1080x1920",
+    "manufacturer": "OnePlus",
+    "device": "devitron",
+    "model": "6T Dev",
+    "cpu": "qcom",
+    "version_code": "314665256"
+  }
+}
